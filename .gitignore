@@ -1,1 +1,4 @@
 propertylite/.venv/
+*.tfstate
+*.tfstate.*
+.terraform/
